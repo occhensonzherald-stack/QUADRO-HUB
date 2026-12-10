@@ -1,0 +1,7 @@
+{
+    "name": "opolcc/washhub",
+    "description": "WASHHUB walk-in car wash management system (PHP OOP, MySQL)",
+    "type": "project",
+    "require": { "php": ">=8.1" },
+    "autoload": { "psr-4": { "App\\": "app/" } }
+}
